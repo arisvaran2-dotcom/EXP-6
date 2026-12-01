@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:*Arisvaran R* | | **Reg. No.:*26018819* | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:*30-11-26* | | **Batch / Section:** | |
 
 ---
 
@@ -69,37 +69,31 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = _10_____ V      Frequency f = 1000______ Hz   
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | |17V |
+| 2 | |34V |
+| 3 | |51V |
+| 4 | |68V|
+| 5 | |85V |
+| 6 | |102V |
+
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | |17V |
+| 2 | |34V |
+| 3 | |51V|
+| 4 | |68V|
+| 5 | |85|
+| 6 | |102V |
+
 
 ## FORMULA
 
