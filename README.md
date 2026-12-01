@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:*Arisvaran R* | | **Reg. No.:*26018819* | |
+| **Name:* Arisvaran R* | | **Reg. No.:* 26018819* | |
 |---|---|---|---|
-| **Date:*30-11-26* | | **Batch / Section:** | |
+| **Date:* 30-11-26* | | **Batch / Section:* 260DJ108* | |
 
 ---
 
