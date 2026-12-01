@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="730" height="606" alt="Screenshot 2026-12-01 092453" src="https://github.com/user-attachments/assets/6e8defe5-a4ec-4421-9f06-464c4efe02c8" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +58,15 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1655" height="822" alt="Screenshot 2026-12-01 092641" src="https://github.com/user-attachments/assets/d135d386-fbcb-439e-bd48-fc9e639f8212" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1788" height="808" alt="Screenshot 2026-12-01 092735" src="https://github.com/user-attachments/assets/90cc819e-3e82-4f6d-b3da-9c58b073559d" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -75,24 +78,24 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | |17V |
-| 2 | |34V |
-| 3 | |51V |
-| 4 | |68V|
-| 5 | |85V |
-| 6 | |102V |
+| 1 | 1|17V |
+| 2 | 2|34V |
+| 3 | 3|51V |
+| 4 | 4|68V|
+| 5 | 5|85V |
+| 6 | 6|102V |
 
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | 1|17V |
-| 2 | |34V |
-| 3 | |51V|
-| 4 | |68V|
-| 5 | |85|
-| 6 | |102V |
+| 1 | -1|17V |
+| 2 | -2|34V |
+| 3 | -3|51V|
+| 4 | -4|68V|
+| 5 | -5|85|
+| 6 | -6|102V |
 
 
 ## FORMULA
@@ -105,7 +108,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="795" height="452" alt="image" src="https://github.com/user-attachments/assets/3424bf2e-0f19-45bf-aba6-7dfb18c08ea5" />
+
 
 **Figure 4:** LVDT characteristics
 
