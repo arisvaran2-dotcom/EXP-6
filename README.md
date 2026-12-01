@@ -87,7 +87,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | |17V |
+| 1 | 1|17V |
 | 2 | |34V |
 | 3 | |51V|
 | 4 | |68V|
